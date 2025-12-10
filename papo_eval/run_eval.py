@@ -90,6 +90,7 @@ def evaluate_jsonl_responses(
     overall_avg_acc = mean(avg_accs) if avg_accs else 0.0
     
     results = {
+        "json": jsonl_path,
         "n_rollout": n_rollout,
         "total_examples": len(data),
         "avg_mean_accuracy": overall_avg_acc,

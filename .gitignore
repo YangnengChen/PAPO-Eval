@@ -178,6 +178,6 @@ swanlog/
 generated_predictions.jsonl
 data/pvd_160k*
 data/images/*
-data/papo/*
+# data/papo/*
 infer_outputs/
 eval_results/

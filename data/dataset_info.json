@@ -13,6 +13,34 @@
       "assistant_tag": "assistant"
     }
   },
+  "MathVision_test": {
+    "file_name": "papo/MathVision_test.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "FanqingM_MMK12": {
+    "file_name": "papo/FanqingM_MMK12.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
   "AI4Math_MathVerse": {
     "file_name": "papo/AI4Math_MathVerse.json",
     "formatting": "sharegpt",

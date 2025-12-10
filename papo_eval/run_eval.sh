@@ -3,7 +3,13 @@
 # Inference path: JSONL file path or model inference dir path
 ### - Directly give the JSONL path if eval acc of a specific dataset
 ### - Give only model dir without JSONL path if eval vision-dependent acc
-JSONL_PATH="./infer_outputs/PAPOGalaxy-PAPO-G-Qwen2.5-VL-7B/hiyouga_geometry3k.jsonl"
+JSONL_PATH=\
+infer_outputs/qwen2_5_vl_7b__dapo_clip_high_0.28_EBA_false_SFT_0.08_perc0.4_entropy_0.4_step_202-global_step_202/We-Math_We-Math.jsonl
+
+
+JSONL_PATH=\
+infer_outputs/VPPO-7B-global_step_202-3/hiyouga_geometry3k.jsonl
+
 
 # Default values
 N_ROLLOUT=8

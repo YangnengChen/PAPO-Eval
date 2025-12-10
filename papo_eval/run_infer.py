@@ -27,8 +27,8 @@ from llamafactory.extras.packages import is_vllm_available
 from llamafactory.hparams import get_infer_args
 from llamafactory.model import load_tokenizer
 
-
 if is_vllm_available():
+    
     from vllm import LLM, SamplingParams
     from vllm.lora.request import LoRARequest
 
@@ -93,7 +93,7 @@ def vllm_infer(
             max_samples=max_samples,
             preprocessing_num_workers=16,
             default_system=default_system,
-            enable_thinking=enable_thinking,
+            # enable_thinking=enable_thinking,
             vllm_config=vllm_config,
             temperature=temperature,
             top_p=top_p,
@@ -391,7 +391,7 @@ def vllm_infer(
             f.write(json.dumps({"idx":idx, "id": test_id, "prompt": text, "predict": pred, "label": label}, ensure_ascii=False) + "\n")
 
     print("*" * 70)
-    print(f"{len(all_prompts)} total generated results have been saved at {save_name}.")
+    print(f"{len(all_prompts)} total generated results have been saved at {save_name}")
     print(f"Each of the {len(train_dataset)} test samples has {loop_n} predictions.")
     print("*" * 70)
 
